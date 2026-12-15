@@ -1,0 +1,26 @@
+#include<stdio.h>
+#include<string.h>
+strcuct employee
+{
+int emp_no;
+char empname[20];
+int age;
+flot emp_sal;
+};
+void main()
+{
+struct employee emp1;
+printf("enter employee number:");
+scanf("%d",&emp1.emp_no);
+printf("enter employee name:");
+scanf("%s",&emp1.empname);
+printf("enter employee age:");
+scanf("%d",&emp1.age);
+printf("enter employee salary:");
+scanf("%f"&emp_sal);
+printf("employee numder=%d\n",emp1.emp_no);
+printf("employee name=%s\n",emp1.empname);
+printf("employee age=%d\n",emp1.age);
+printf("employee salary=%f\nemp1.emp_sal);
+}
+
